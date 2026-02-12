@@ -3,7 +3,7 @@ import 'package:dio/dio.dart';
 class ApiService {
   final Dio dio = Dio();
 
-  static const apiKey = "f23913bf54dfe7f89d67f39aef928e00";
+  static const apiKey = "ADD YOUR KEY HERE <-------";
   static const baseUrl = "https://api.themoviedb.org/3";
 
   Future<List<dynamic>> getPopular(int page) async {
